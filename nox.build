@@ -1,0 +1,9 @@
+project "air" {
+    version = "2.1.0"
+    license = "Apache-2.0"
+    description = "Atom Intermediate Representation"
+
+    library.rust "atom_air" {
+        sources = ["src/lib.rs"]
+    }
+}
